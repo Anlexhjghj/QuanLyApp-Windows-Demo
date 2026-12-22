@@ -1,0 +1,10 @@
+# Visual Studio & Build outputs
+.vs/
+bin/
+obj/
+Release/
+Debug/
+*.user
+*.suo
+*.msi
+*.exe

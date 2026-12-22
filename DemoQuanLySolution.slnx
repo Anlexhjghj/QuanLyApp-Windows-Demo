@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DemoQuanLyApp/DemoQuanLyApp.csproj" Id="e4dd67f0-f475-406c-a297-ee72c5f87b42" />
+  <Project Path="Setup_DemoQuanLy/Setup_DemoQuanLy.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
