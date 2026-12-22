@@ -16,6 +16,7 @@ namespace DemoQuanLyApp
         public Form1()
         {
             InitializeComponent();
+            this.Text = "Quan Ly App - v1.1.0";
         }
 
         private void Form1_Load(object sender, EventArgs e)
